@@ -23,14 +23,14 @@ jobs:
           set -eu
           tag="${GITHUB_REF_NAME#release/}"
           dir="dist/$tag"
-          for f in jvclip_win64.zip jvclip_app.zip jvclip_update.json jvclip_update.json.sig notes.md; do
+          for f in jvclip_win64.zip jvclip_update_app.zip jvclip_update.json jvclip_update.json.sig notes.md; do
             test -f "$dir/$f" || { echo "missing $dir/$f"; exit 1; }
           done
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "release $tag already exists"; exit 1
           fi
-          assets=("$dir"/jvclip_win64.zip "$dir"/jvclip_app.zip "$dir"/jvclip_update.json "$dir"/jvclip_update.json.sig)
-          if [ -f "$dir/jvclip_ffmpeg.zip" ]; then assets+=("$dir/jvclip_ffmpeg.zip"); fi
+          assets=("$dir"/jvclip_win64.zip "$dir"/jvclip_update_app.zip "$dir"/jvclip_update.json "$dir"/jvclip_update.json.sig)
+          if [ -f "$dir/jvclip_update_ffmpeg.zip" ]; then assets+=("$dir/jvclip_update_ffmpeg.zip"); fi
           gh release create "$tag" "${assets[@]}" --target main --title "jvclip $tag" --notes-file "$dir/notes.md"
 
       - name: Delete the release branch
