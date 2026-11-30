@@ -1,0 +1,38 @@
+# release/vX.Y.Z ブランチに置いたファイルから GitHub リリースを作る。
+# ファイルは手元でビルド・署名したもの（署名用の鍵は GitHub に置かない）。
+# リリースのタグは main に付け、作り終えたら release/ ブランチは消す。
+name: release
+
+on:
+  push:
+    branches: ['release/v*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="${GITHUB_REF_NAME#release/}"
+          dir="dist/$tag"
+          for f in jvclip_win64.zip jvclip_app.zip jvclip_update.json jvclip_update.json.sig notes.md; do
+            test -f "$dir/$f" || { echo "missing $dir/$f"; exit 1; }
+          done
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "release $tag already exists"; exit 1
+          fi
+          assets=("$dir"/jvclip_win64.zip "$dir"/jvclip_app.zip "$dir"/jvclip_update.json "$dir"/jvclip_update.json.sig)
+          if [ -f "$dir/jvclip_ffmpeg.zip" ]; then assets+=("$dir/jvclip_ffmpeg.zip"); fi
+          gh release create "$tag" "${assets[@]}" --target main --title "jvclip $tag" --notes-file "$dir/notes.md"
+
+      - name: Delete the release branch
+        if: always()
+        run: git push origin --delete "$GITHUB_REF_NAME"
