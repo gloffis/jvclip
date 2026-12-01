@@ -5,7 +5,7 @@ A Windows tool that automatically cuts highlight videos for each match from your
 
 ## ダウンロード / Download
 
-**配布ページ / Download page: https://gloffis.github.io/jvclip/**
+**配布ページ / Download page: https://gloffis.com/products/jvclip/**
 
 [Releases](https://github.com/gloffis/jvclip/releases/latest) から `jvclip_win64.zip` をダウンロードし、好きな場所に展開して `jvclip.exe` を起動してください。
 Download `jvclip_win64.zip` from [Releases](https://github.com/gloffis/jvclip/releases/latest), extract it anywhere, and run `jvclip.exe`.
