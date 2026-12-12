@@ -1,32 +1,45 @@
-# jvclip
+# JVClip
 
-**just volleyball** の録画から、試合ごとのハイライト動画を自動で作る Windows 用ツールです。
-A Windows tool that automatically cuts highlight videos for each match from your **just volleyball** recordings.
+**Just Volleyball** の録画を試合ごとに分けて、スパイクやロングラリーのハイライトを自動で作る Windows アプリです。
 
-## ダウンロード / Download
+[公式配布ページ](https://gloffis.com/products/jvclip/) · [最新版をダウンロード（Windows 64ビット）](https://github.com/gloffis/jvclip/releases/latest/download/jvclip_win64.zip) · [リリース履歴](https://github.com/gloffis/jvclip/releases)
 
-**配布ページ / Download page: https://gloffis.com/products/jvclip/**
+## はじめに
 
-[Releases](https://github.com/gloffis/jvclip/releases/latest) から `jvclip_win64.zip` をダウンロードし、好きな場所に展開して `jvclip.exe` を起動してください。
-Download `jvclip_win64.zip` from [Releases](https://github.com/gloffis/jvclip/releases/latest), extract it anywhere, and run `jvclip.exe`.
+1. `jvclip_win64.zip` を展開し、フォルダー内の `jvclip.exe` を起動します。
+2. 録画を取り込んで「確認」を開き、ハイライトと試合全体を見比べます。
+3. 「STUDIO」でラリーを選ぶと、元の録画とハイライトの採用状態を残したまま別の動画を保存できます。
 
-- 新しいバージョンが出ると、アプリ内に通知が出てボタンひとつで更新できます。
-  When a new version is out, the app shows a notice and updates with one click.
-- Releases にある jvclip_update〜 と Source code は自動更新用などなので、ダウンロード不要です。
-  The jvclip_update… files and Source code in Releases are for the in-app updater — no need to download them.
-- 初回起動時に Windows SmartScreen の警告が出た場合は「詳細情報」→「実行」を押してください。
-  If Windows SmartScreen warns you on first launch, click "More info" → "Run anyway".
+**v1.0.0 をお使いの方は v1.1.0 への更新を選べます。** アプリ内の通知から更新できます。手動でインストールする場合は上記の ZIP だけで始められます。
 
-## できること / Features
+## できること
 
-- 録画を試合ごとに自動分割 / Splits recordings into matches
-- スパイク・ロングラリー・粘りのラリーなどを選んで横向きハイライトを作成 / Builds landscape highlights from spikes, long rallies and more
-- ラリーごとの情報を JSON で出力 / Writes per-rally JSON
-- GUI で確認・修正してから書き出し / Review and adjust in the GUI before exporting
+| | FREE | PRO |
+|---|---|---|
+| 試合の確認 | ハイライト、試合全体、俯瞰図、ラリー記録の JSON 保存 | FREE の全機能、自動録画、試合分析、球速の表示 |
+| STUDIO | ラリーを選んで横動画に保存、透かし付き | 透かしなし、縦動画、スロー、一時停止、俯瞰リプレイ |
+| 見せ場と成績 | ラリーを手動で選択 | 珍プレー、1日の TOP 5・10、神レシーブ、決定ブロック、フレンド連携、戦績・相性、技術分析、成績カード |
 
-## 注意 / Notes
+**「名前を隠す」「音声なし」は両プランで使えます。** 自動で隠しきれない名前はドラッグで補正できます。音声にも名前が残ることがあるため、共有する前に完成した動画を最後まで確認してください。JVClip 独自解析による球速や落下位置は推定値です。
 
-- 非公式のファンメイドツールです。ゲームの開発元とは関係ありません。
-  This is an unofficial fan-made tool, not affiliated with the game's developer.
-- 無料版の出力には透かしが入ります。 / Free version output includes a watermark.
-- 利用は自己責任でお願いします。 / Use at your own risk.
+v1.1.0 の Windows 実行ファイルには発行元の署名がありません。アプリ内更新では更新情報の電子署名とファイルのハッシュを検証します。
+
+非公式のファンメイドツールです。ゲームの開発元とは関係ありません。ご利用は自己責任でお願いします。
+
+---
+
+## English
+
+JVClip splits your **Just Volleyball** recordings into matches and automatically picks highlights such as spikes and long rallies.
+
+[Product page](https://gloffis.com/products/jvclip/) · [Download for Windows x64](https://github.com/gloffis/jvclip/releases/latest/download/jvclip_win64.zip) · [Release notes](https://github.com/gloffis/jvclip/releases)
+
+Extract `jvclip_win64.zip` and run `jvclip.exe`. Import a recording, open **Review**, then use **STUDIO** to export selected rallies as a separate video. Your original recording and highlight picks stay intact.
+
+- **FREE** includes highlights, full matches, a court view, per-rally JSON and watermarked landscape exports.
+- **PRO** adds automatic recording, match analysis, ball speeds, daily TOP 5 and TOP 10, wild plays, great saves, winning blocks and plays with a friend. Review performance and technique, save player cards and export watermark-free videos in landscape or portrait with slow motion, freeze frames and court replays. Speeds and landing positions are estimates.
+- **Both plans** offer **Hide names** and **Mute audio**. Drag to cover missed names and check the entire video and audio before sharing.
+
+**Updating from v1.0.0 to v1.1.0 is optional.** You can update in the app. The v1.1.0 Windows executable has no publisher signature. The in-app updater checks the signed update manifest and file hashes.
+
+JVClip is an unofficial fan-made tool, unaffiliated with the game developer. Use it at your own risk.
