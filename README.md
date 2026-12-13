@@ -10,7 +10,9 @@
 2. 録画を取り込んで「確認」を開き、ハイライトと試合全体を見比べます。
 3. 「STUDIO」でラリーを選ぶと、元の録画とハイライトの採用状態を残したまま別の動画を保存できます。
 
-**v1.0.0 と v1.1.0 から v1.2.0 への更新は任意です。** アプリ右上の「UPDATE」から更新できます。
+**v1.2.1 は v1.0.0、v1.1.0、v1.2.0 からの任意更新です。** アプリ右上の「UPDATE」から更新できます。
+
+途中退出した試合と次の試合が同じハイライトに入っている場合は、更新後に **取り込み → 対象の録画の「…」→ 再検出** を選びます。元の録画か「試合全体」の動画が必要です。
 
 ## 言語設定 / Language
 
@@ -38,7 +40,7 @@ Both plans follow your Windows language preferences by default. Save your select
 
 **「名前を隠す」「音声なし」は両プランで使えます。** 自動で隠しきれない名前はドラッグで補正できます。音声にも名前が残ることがあるため、共有する前に完成した動画を最後まで確認してください。JVClip 独自解析による球速や落下位置は推定値です。
 
-v1.2.0 の Windows 実行ファイルには発行元の署名がありません。アプリ内更新では更新情報の電子署名とファイルのハッシュを検証します。
+v1.2.1 の Windows 実行ファイルには発行元の署名がありません。アプリ内更新では更新情報の電子署名とファイルのハッシュを検証します。
 
 非公式のファンメイドツールです。ゲームの開発元とは関係ありません。ご利用は自己責任でお願いします。
 
@@ -56,6 +58,8 @@ Extract `jvclip_win64.zip` and run `jvclip.exe`. Import a recording, open **Revi
 - **PRO** adds automatic recording, match analysis, ball speeds, daily TOP 5 and TOP 10, wild plays, great saves, winning blocks and plays with a friend. Review performance and technique, save player cards and export watermark-free videos in landscape or portrait with slow motion, freeze frames and court replays. Speeds and landing positions are estimates.
 - **Both plans** offer **Hide names** and **Mute audio**. Drag to cover missed names and check the entire video and audio before sharing.
 
-**Updating to v1.2.0 is optional if you use v1.0.0 or v1.1.0.** Select **UPDATE** in the app. The v1.2.0 Windows executable has no publisher signature. The in-app updater checks the signed update manifest and file hashes.
+**Updating to v1.2.1 is optional if you use v1.0.0, v1.1.0 or v1.2.0.** Select **UPDATE** in the app. The v1.2.1 Windows executable has no publisher signature. The in-app updater checks the signed update manifest and file hashes.
+
+If two matches were combined after you left one early, update JVClip, open **Import** and select **… → Re-detect** on the recording. Keep the original recording or full-match video available.
 
 JVClip is an unofficial fan-made tool, unaffiliated with the game developer. Use it at your own risk.
